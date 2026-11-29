@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T22:00:53Z",
+  "updated_at_utc": "2026-11-29T03:08:29Z",
   "source": "aisstream",
   "positions": {
     "316002986": {
@@ -12,6 +12,17 @@
       "heading": null,
       "nav_status": "Transmitting Static AIS",
       "timestamp_utc": "2026-11-28T05:55:56Z"
+    },
+    "316005204": {
+      "mmsi": "316005204",
+      "vessel_id": "ccgs-cape-ann",
+      "lat": 49.15502,
+      "lon": -125.90845,
+      "sog": 0.0,
+      "cog": 238.7,
+      "heading": 69,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-11-29T03:10:04Z"
     },
     "316005377": {
       "mmsi": "316005377",
