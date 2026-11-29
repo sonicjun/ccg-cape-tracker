@@ -1,17 +1,28 @@
 {
-  "updated_at_utc": "2026-11-29T12:20:14Z",
+  "updated_at_utc": "2026-11-29T20:46:00Z",
   "source": "aisstream",
   "positions": {
+    "316001481": {
+      "mmsi": "316001481",
+      "vessel_id": "ccgs-cape-calvert",
+      "lat": 48.42382,
+      "lon": -123.38467,
+      "sog": 0.0,
+      "cog": 245.2,
+      "heading": 107,
+      "nav_status": "Under way using engine",
+      "timestamp_utc": "2026-11-29T20:50:22Z"
+    },
     "316002986": {
       "mmsi": "316002986",
       "vessel_id": "ccgs-cape-mudge",
-      "lat": 53.23807,
-      "lon": -131.8625,
-      "sog": 0.0,
-      "cog": 0.0,
-      "heading": null,
-      "nav_status": "Transmitting Static AIS",
-      "timestamp_utc": "2026-11-28T05:55:56Z"
+      "lat": 53.19936,
+      "lon": -132.00926,
+      "sog": 2.4,
+      "cog": 187.0,
+      "heading": 191,
+      "nav_status": "Under way using engine",
+      "timestamp_utc": "2026-11-29T20:49:09Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -28,12 +39,12 @@
       "mmsi": "316005377",
       "vessel_id": "ccgs-cape-storm",
       "lat": 43.30025,
-      "lon": -79.80299,
+      "lon": -79.803,
       "sog": 0.0,
-      "cog": 214.8,
-      "heading": 245,
+      "cog": 106.5,
+      "heading": 244,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-11-27T23:38:49Z"
+      "timestamp_utc": "2026-11-29T20:47:49Z"
     },
     "316017163": {
       "mmsi": "316017163",
