@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-29T20:46:00Z",
+  "updated_at_utc": "2026-11-30T02:23:54Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -12,6 +12,17 @@
       "heading": 107,
       "nav_status": "Under way using engine",
       "timestamp_utc": "2026-11-29T20:50:22Z"
+    },
+    "316002528": {
+      "mmsi": "316002528",
+      "vessel_id": "ccgs-cape-norman",
+      "lat": 50.70539,
+      "lon": -57.35074,
+      "sog": 0.0,
+      "cog": 136.5,
+      "heading": 53,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-11-30T02:28:01Z"
     },
     "316002986": {
       "mmsi": "316002986",
