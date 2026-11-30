@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T02:23:54Z",
+  "updated_at_utc": "2026-11-30T12:00:09Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -19,10 +19,10 @@
       "lat": 50.70539,
       "lon": -57.35074,
       "sog": 0.0,
-      "cog": 136.5,
-      "heading": 53,
-      "nav_status": "Moored",
-      "timestamp_utc": "2026-11-30T02:28:01Z"
+      "cog": 0.0,
+      "heading": null,
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-11-30T12:03:08Z"
     },
     "316002986": {
       "mmsi": "316002986",
@@ -38,24 +38,24 @@
     "316005204": {
       "mmsi": "316005204",
       "vessel_id": "ccgs-cape-ann",
-      "lat": 49.15502,
+      "lat": 49.15501,
       "lon": -125.90845,
       "sog": 0.0,
-      "cog": 238.7,
-      "heading": 69,
+      "cog": 78.3,
+      "heading": 72,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-11-29T03:10:04Z"
+      "timestamp_utc": "2026-11-30T12:01:04Z"
     },
     "316005377": {
       "mmsi": "316005377",
       "vessel_id": "ccgs-cape-storm",
       "lat": 43.30025,
-      "lon": -79.803,
+      "lon": -79.80299,
       "sog": 0.0,
-      "cog": 106.5,
+      "cog": 255.4,
       "heading": 244,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-11-29T20:47:49Z"
+      "timestamp_utc": "2026-11-30T12:02:48Z"
     },
     "316017163": {
       "mmsi": "316017163",
