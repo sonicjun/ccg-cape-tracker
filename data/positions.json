@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T09:14:12Z",
+  "updated_at_utc": "2026-12-04T18:14:14Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -12,6 +12,17 @@
       "heading": 107,
       "nav_status": "Under way using engine",
       "timestamp_utc": "2026-11-29T20:50:22Z"
+    },
+    "316001556": {
+      "mmsi": "316001556",
+      "vessel_id": "ccgs-cape-sutil",
+      "lat": 48.65176,
+      "lon": -123.44703,
+      "sog": 0.0,
+      "cog": 77.9,
+      "heading": null,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-04T18:16:49Z"
     },
     "316002528": {
       "mmsi": "316002528",
@@ -34,6 +45,17 @@
       "heading": 191,
       "nav_status": "Under way using engine",
       "timestamp_utc": "2026-11-29T20:49:09Z"
+    },
+    "316004106": {
+      "mmsi": "316004106",
+      "vessel_id": "ccgs-cape-mckay",
+      "lat": 48.6709,
+      "lon": -123.40757,
+      "sog": 5.4,
+      "cog": 237.9,
+      "heading": 236,
+      "nav_status": "Under way using engine",
+      "timestamp_utc": "2026-12-04T18:15:35Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -63,10 +85,21 @@
       "lat": 43.30025,
       "lon": -79.803,
       "sog": 0.0,
-      "cog": 311.4,
+      "cog": 71.6,
       "heading": 244,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-04T09:14:49Z"
+      "timestamp_utc": "2026-12-04T18:17:48Z"
+    },
+    "316017162": {
+      "mmsi": "316017162",
+      "vessel_id": "ccgs-cape-naden",
+      "lat": 48.65103,
+      "lon": -123.44731,
+      "sog": 0.0,
+      "cog": 233.3,
+      "heading": null,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-04T18:14:58Z"
     },
     "316017163": {
       "mmsi": "316017163",
