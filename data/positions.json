@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T09:27:56Z",
+  "updated_at_utc": "2026-12-05T18:19:30Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -49,13 +49,13 @@
     "316004106": {
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
-      "lat": 48.6709,
-      "lon": -123.40757,
-      "sog": 5.4,
-      "cog": 237.9,
-      "heading": 236,
+      "lat": 48.75315,
+      "lon": -123.41254,
+      "sog": 24.6,
+      "cog": 253.5,
+      "heading": 253,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-04T18:15:35Z"
+      "timestamp_utc": "2026-12-05T18:21:21Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -104,13 +104,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02225,
+      "lat": 50.02224,
       "lon": -125.2383,
       "sog": 0.0,
-      "cog": 176.5,
-      "heading": 254,
+      "cog": 303.7,
+      "heading": 253,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-05T09:30:37Z"
+      "timestamp_utc": "2026-12-05T18:21:56Z"
     }
   }
 }
