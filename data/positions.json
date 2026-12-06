@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T18:19:30Z",
+  "updated_at_utc": "2026-12-06T00:23:51Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -105,12 +105,12 @@
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
       "lat": 50.02224,
-      "lon": -125.2383,
+      "lon": -125.23831,
       "sog": 0.0,
-      "cog": 303.7,
+      "cog": 332.6,
       "heading": 253,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-05T18:21:56Z"
+      "timestamp_utc": "2026-12-06T00:27:59Z"
     }
   }
 }
