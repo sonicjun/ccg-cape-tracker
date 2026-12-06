@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T00:23:51Z",
+  "updated_at_utc": "2026-12-06T07:57:04Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -60,13 +60,13 @@
     "316005204": {
       "mmsi": "316005204",
       "vessel_id": "ccgs-cape-ann",
-      "lat": 48.91569,
-      "lon": -125.78662,
-      "sog": 0.7,
-      "cog": 310.3,
-      "heading": 122,
-      "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-05T01:14:03Z"
+      "lat": 49.15503,
+      "lon": -125.90845,
+      "sog": 0.0,
+      "cog": 327.2,
+      "heading": 70,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-06T07:59:26Z"
     },
     "316005337": {
       "mmsi": "316005337",
@@ -104,13 +104,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02224,
-      "lon": -125.23831,
+      "lat": 50.02225,
+      "lon": -125.2383,
       "sog": 0.0,
-      "cog": 332.6,
-      "heading": 253,
+      "cog": 5.2,
+      "heading": 254,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-06T00:27:59Z"
+      "timestamp_utc": "2026-12-06T08:01:13Z"
     }
   }
 }
