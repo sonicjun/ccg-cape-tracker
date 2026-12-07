@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T04:24:57Z",
+  "updated_at_utc": "2026-12-07T15:56:07Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -49,13 +49,13 @@
     "316004106": {
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
-      "lat": 48.75315,
-      "lon": -123.41254,
-      "sog": 24.6,
-      "cog": 253.5,
-      "heading": 253,
+      "lat": 48.85407,
+      "lon": -123.498,
+      "sog": 0.0,
+      "cog": 176.5,
+      "heading": 214,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-05T18:21:21Z"
+      "timestamp_utc": "2026-12-07T15:58:39Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -82,35 +82,35 @@
     "316005377": {
       "mmsi": "316005377",
       "vessel_id": "ccgs-cape-storm",
-      "lat": 43.30025,
+      "lat": 43.30024,
       "lon": -79.80299,
       "sog": 0.0,
-      "cog": 249.0,
-      "heading": 245,
+      "cog": 114.1,
+      "heading": 244,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-07T04:26:49Z"
+      "timestamp_utc": "2026-12-07T15:59:49Z"
     },
     "316017162": {
       "mmsi": "316017162",
       "vessel_id": "ccgs-cape-naden",
-      "lat": 48.65103,
-      "lon": -123.44731,
+      "lat": 48.65116,
+      "lon": -123.44722,
       "sog": 0.0,
-      "cog": 233.3,
+      "cog": 294.1,
       "heading": null,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-04T18:14:58Z"
+      "timestamp_utc": "2026-12-07T16:00:10Z"
     },
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02225,
+      "lat": 50.02224,
       "lon": -125.23831,
       "sog": 0.0,
-      "cog": 357.2,
+      "cog": 77.3,
       "heading": 254,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-07T04:28:57Z"
+      "timestamp_utc": "2026-12-07T15:58:36Z"
     }
   }
 }
