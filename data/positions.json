@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T23:02:21Z",
+  "updated_at_utc": "2026-12-07T04:24:57Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -16,13 +16,13 @@
     "316001556": {
       "mmsi": "316001556",
       "vessel_id": "ccgs-cape-sutil",
-      "lat": 48.65176,
+      "lat": 48.65177,
       "lon": -123.44703,
       "sog": 0.0,
-      "cog": 77.9,
+      "cog": 0.0,
       "heading": null,
-      "nav_status": "Moored",
-      "timestamp_utc": "2026-12-04T18:16:49Z"
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-12-07T04:27:25Z"
     },
     "316002528": {
       "mmsi": "316002528",
@@ -83,12 +83,12 @@
       "mmsi": "316005377",
       "vessel_id": "ccgs-cape-storm",
       "lat": 43.30025,
-      "lon": -79.803,
+      "lon": -79.80299,
       "sog": 0.0,
-      "cog": 71.6,
-      "heading": 244,
+      "cog": 249.0,
+      "heading": 245,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-04T18:17:48Z"
+      "timestamp_utc": "2026-12-07T04:26:49Z"
     },
     "316017162": {
       "mmsi": "316017162",
@@ -104,13 +104,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02224,
+      "lat": 50.02225,
       "lon": -125.23831,
       "sog": 0.0,
-      "cog": 283.9,
+      "cog": 357.2,
       "heading": 254,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-06T23:06:16Z"
+      "timestamp_utc": "2026-12-07T04:28:57Z"
     }
   }
 }
