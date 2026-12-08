@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T04:47:19Z",
+  "updated_at_utc": "2026-12-08T16:10:12Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -27,13 +27,13 @@
     "316002528": {
       "mmsi": "316002528",
       "vessel_id": "ccgs-cape-norman",
-      "lat": 50.70539,
-      "lon": -57.35073,
+      "lat": 48.96372,
+      "lon": -58.01824,
       "sog": 0.0,
-      "cog": 0.0,
-      "heading": null,
-      "nav_status": "Transmitting Static AIS",
-      "timestamp_utc": "2026-12-04T09:15:29Z"
+      "cog": 313.1,
+      "heading": 94,
+      "nav_status": "Under way using engine",
+      "timestamp_utc": "2026-12-08T16:11:35Z"
     },
     "316002986": {
       "mmsi": "316002986",
@@ -50,12 +50,12 @@
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
       "lat": 48.85407,
-      "lon": -123.49801,
+      "lon": -123.498,
       "sog": 0.0,
-      "cog": 118.8,
+      "cog": 89.0,
       "heading": 216,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-08T04:49:19Z"
+      "timestamp_utc": "2026-12-08T16:10:50Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -82,24 +82,24 @@
     "316005377": {
       "mmsi": "316005377",
       "vessel_id": "ccgs-cape-storm",
-      "lat": 43.30024,
-      "lon": -79.80299,
+      "lat": 43.30025,
+      "lon": -79.803,
       "sog": 0.0,
-      "cog": 114.1,
-      "heading": 244,
-      "nav_status": "Moored",
-      "timestamp_utc": "2026-12-07T15:59:49Z"
+      "cog": 0.0,
+      "heading": null,
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-12-08T16:11:07Z"
     },
     "316017162": {
       "mmsi": "316017162",
       "vessel_id": "ccgs-cape-naden",
-      "lat": 48.65116,
-      "lon": -123.44722,
-      "sog": 0.0,
-      "cog": 294.1,
+      "lat": 48.65107,
+      "lon": -123.44706,
+      "sog": 0.2,
+      "cog": 12.7,
       "heading": null,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-07T16:00:10Z"
+      "timestamp_utc": "2026-12-08T16:13:41Z"
     },
     "316017163": {
       "mmsi": "316017163",
