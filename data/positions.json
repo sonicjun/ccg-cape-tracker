@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T16:10:12Z",
+  "updated_at_utc": "2026-12-09T01:59:17Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -52,10 +52,10 @@
       "lat": 48.85407,
       "lon": -123.498,
       "sog": 0.0,
-      "cog": 89.0,
-      "heading": 216,
+      "cog": 187.4,
+      "heading": 217,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-08T16:10:50Z"
+      "timestamp_utc": "2026-12-09T02:00:09Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -85,10 +85,10 @@
       "lat": 43.30025,
       "lon": -79.803,
       "sog": 0.0,
-      "cog": 0.0,
-      "heading": null,
-      "nav_status": "Transmitting Static AIS",
-      "timestamp_utc": "2026-12-08T16:11:07Z"
+      "cog": 277.1,
+      "heading": 243,
+      "nav_status": "Aground",
+      "timestamp_utc": "2026-12-09T02:03:20Z"
     },
     "316017162": {
       "mmsi": "316017162",
