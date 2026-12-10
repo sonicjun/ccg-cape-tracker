@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T14:33:08Z",
+  "updated_at_utc": "2026-12-10T05:27:04Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -28,12 +28,12 @@
       "mmsi": "316002528",
       "vessel_id": "ccgs-cape-norman",
       "lat": 48.96372,
-      "lon": -58.01824,
+      "lon": -58.01826,
       "sog": 0.0,
-      "cog": 313.1,
+      "cog": 345.8,
       "heading": 94,
-      "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-08T16:11:35Z"
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-10T05:27:26Z"
     },
     "316002986": {
       "mmsi": "316002986",
@@ -85,10 +85,21 @@
       "lat": 43.30025,
       "lon": -79.80299,
       "sog": 0.0,
-      "cog": 336.9,
-      "heading": 244,
+      "cog": 214.4,
+      "heading": 245,
       "nav_status": "Aground",
-      "timestamp_utc": "2026-12-09T14:34:10Z"
+      "timestamp_utc": "2026-12-10T05:29:10Z"
+    },
+    "316006713": {
+      "mmsi": "316006713",
+      "vessel_id": "ccgs-cape-edensaw",
+      "lat": 43.30031,
+      "lon": -79.80299,
+      "sog": 0.0,
+      "cog": 215.3,
+      "heading": null,
+      "nav_status": "Under way using engine",
+      "timestamp_utc": "2026-12-10T05:30:27Z"
     },
     "316017159": {
       "mmsi": "316017159",
@@ -115,13 +126,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02224,
-      "lon": -125.23831,
+      "lat": 50.02225,
+      "lon": -125.2383,
       "sog": 0.0,
-      "cog": 77.3,
+      "cog": 210.7,
       "heading": 254,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-07T15:58:36Z"
+      "timestamp_utc": "2026-12-10T05:30:20Z"
     }
   }
 }
