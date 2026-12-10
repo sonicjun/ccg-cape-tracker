@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T05:27:04Z",
+  "updated_at_utc": "2026-12-10T21:11:59Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -22,18 +22,18 @@
       "cog": 0.0,
       "heading": null,
       "nav_status": "Transmitting Static AIS",
-      "timestamp_utc": "2026-12-09T14:35:35Z"
+      "timestamp_utc": "2026-12-10T21:12:42Z"
     },
     "316002528": {
       "mmsi": "316002528",
       "vessel_id": "ccgs-cape-norman",
-      "lat": 48.96372,
+      "lat": 48.96373,
       "lon": -58.01826,
       "sog": 0.0,
-      "cog": 345.8,
-      "heading": 94,
-      "nav_status": "Moored",
-      "timestamp_utc": "2026-12-10T05:27:26Z"
+      "cog": 0.0,
+      "heading": null,
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-12-10T21:15:32Z"
     },
     "316002986": {
       "mmsi": "316002986",
@@ -49,13 +49,13 @@
     "316004106": {
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
-      "lat": 48.85407,
-      "lon": -123.498,
-      "sog": 0.0,
-      "cog": 215.4,
-      "heading": 215,
+      "lat": 48.89079,
+      "lon": -123.33029,
+      "sog": 7.2,
+      "cog": 332.9,
+      "heading": 329,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-09T14:36:10Z"
+      "timestamp_utc": "2026-12-10T21:14:33Z"
     },
     "316005204": {
       "mmsi": "316005204",
@@ -94,12 +94,12 @@
       "mmsi": "316006713",
       "vessel_id": "ccgs-cape-edensaw",
       "lat": 43.30031,
-      "lon": -79.80299,
+      "lon": -79.80301,
       "sog": 0.0,
-      "cog": 215.3,
+      "cog": 185.2,
       "heading": null,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-10T05:30:27Z"
+      "timestamp_utc": "2026-12-10T21:14:19Z"
     },
     "316017159": {
       "mmsi": "316017159",
@@ -126,13 +126,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02225,
-      "lon": -125.2383,
+      "lat": 50.02224,
+      "lon": -125.23831,
       "sog": 0.0,
-      "cog": 210.7,
-      "heading": 254,
+      "cog": 254.7,
+      "heading": 253,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-10T05:30:20Z"
+      "timestamp_utc": "2026-12-10T21:14:01Z"
     }
   }
 }
