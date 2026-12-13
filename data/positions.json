@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T19:57:04Z",
+  "updated_at_utc": "2026-12-13T08:23:44Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -85,10 +85,10 @@
       "lat": 43.30025,
       "lon": -79.80299,
       "sog": 0.0,
-      "cog": 163.7,
-      "heading": 245,
-      "nav_status": "Aground",
-      "timestamp_utc": "2026-12-12T04:07:30Z"
+      "cog": 0.0,
+      "heading": null,
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-12-13T08:24:08Z"
     },
     "316006713": {
       "mmsi": "316006713",
