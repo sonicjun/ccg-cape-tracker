@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T08:23:44Z",
+  "updated_at_utc": "2026-12-13T23:58:27Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -49,13 +49,13 @@
     "316004106": {
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
-      "lat": 48.74172,
-      "lon": -123.61776,
+      "lat": 48.85407,
+      "lon": -123.49801,
       "sog": 0.0,
-      "cog": 222.1,
-      "heading": 280,
+      "cog": 214.2,
+      "heading": 216,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-12T20:00:59Z"
+      "timestamp_utc": "2026-12-13T23:59:34Z"
     },
     "316005204": {
       "mmsi": "316005204",
