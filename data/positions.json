@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T20:42:18Z",
+  "updated_at_utc": "2026-12-19T00:03:17Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -49,24 +49,24 @@
     "316004106": {
       "mmsi": "316004106",
       "vessel_id": "ccgs-cape-mckay",
-      "lat": 48.80834,
-      "lon": -123.40856,
-      "sog": 24.8,
-      "cog": 128.9,
-      "heading": 129,
+      "lat": 48.83597,
+      "lon": -123.44612,
+      "sog": 24.5,
+      "cog": 261.7,
+      "heading": 259,
       "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-18T20:46:14Z"
+      "timestamp_utc": "2026-12-19T00:04:56Z"
     },
     "316005204": {
       "mmsi": "316005204",
       "vessel_id": "ccgs-cape-ann",
-      "lat": 49.13335,
-      "lon": -125.92437,
-      "sog": 21.3,
-      "cog": 333.0,
-      "heading": 335,
-      "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-18T20:44:33Z"
+      "lat": 49.15502,
+      "lon": -125.90845,
+      "sog": 0.0,
+      "cog": 274.4,
+      "heading": 68,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-19T00:06:24Z"
     },
     "316005337": {
       "mmsi": "316005337",
@@ -89,6 +89,17 @@
       "heading": 243,
       "nav_status": "Aground",
       "timestamp_utc": "2026-12-16T04:56:49Z"
+    },
+    "316005378": {
+      "mmsi": "316005378",
+      "vessel_id": "ccgs-cape-mercy",
+      "lat": 42.78217,
+      "lon": -80.19492,
+      "sog": 0.0,
+      "cog": 300.1,
+      "heading": null,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-19T00:05:10Z"
     },
     "316006713": {
       "mmsi": "316006713",
