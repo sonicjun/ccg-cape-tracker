@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T18:06:57Z",
+  "updated_at_utc": "2026-12-20T21:50:31Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -126,13 +126,13 @@
     "316017162": {
       "mmsi": "316017162",
       "vessel_id": "ccgs-cape-naden",
-      "lat": 48.6512,
-      "lon": -123.44724,
+      "lat": 48.65132,
+      "lon": -123.44725,
       "sog": 0.0,
-      "cog": 336.1,
+      "cog": 128.5,
       "heading": null,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-20T18:08:54Z"
+      "timestamp_utc": "2026-12-20T21:54:28Z"
     },
     "316017163": {
       "mmsi": "316017163",
