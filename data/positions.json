@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T21:50:31Z",
+  "updated_at_utc": "2026-12-21T00:52:45Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
@@ -60,13 +60,13 @@
     "316005204": {
       "mmsi": "316005204",
       "vessel_id": "ccgs-cape-ann",
-      "lat": 49.15502,
-      "lon": -125.90845,
+      "lat": 49.15503,
+      "lon": -125.90844,
       "sog": 0.0,
-      "cog": 274.4,
-      "heading": 68,
+      "cog": 62.7,
+      "heading": 71,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-19T00:06:24Z"
+      "timestamp_utc": "2026-12-21T00:54:35Z"
     },
     "316005337": {
       "mmsi": "316005337",
@@ -126,13 +126,13 @@
     "316017162": {
       "mmsi": "316017162",
       "vessel_id": "ccgs-cape-naden",
-      "lat": 48.65132,
-      "lon": -123.44725,
+      "lat": 48.65114,
+      "lon": -123.44718,
       "sog": 0.0,
-      "cog": 128.5,
+      "cog": 345.3,
       "heading": null,
       "nav_status": "Moored",
-      "timestamp_utc": "2026-12-20T21:54:28Z"
+      "timestamp_utc": "2026-12-21T00:54:27Z"
     },
     "316017163": {
       "mmsi": "316017163",
