@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-22T11:55:37Z",
+  "updated_at_utc": "2026-12-22T18:40:56Z",
   "source": "aisstream",
   "positions": {
     "316001481": {
       "mmsi": "316001481",
       "vessel_id": "ccgs-cape-calvert",
-      "lat": 48.4236,
-      "lon": -123.3855,
-      "sog": 0.1,
-      "cog": 13.9,
-      "heading": 215,
-      "nav_status": "Under way using engine",
-      "timestamp_utc": "2026-12-15T10:58:38Z"
+      "lat": 48.41908,
+      "lon": -123.38804,
+      "sog": 0.0,
+      "cog": 7.5,
+      "heading": 318,
+      "nav_status": "Moored",
+      "timestamp_utc": "2026-12-22T18:43:29Z"
     },
     "316001556": {
       "mmsi": "316001556",
@@ -61,12 +61,12 @@
       "mmsi": "316005204",
       "vessel_id": "ccgs-cape-ann",
       "lat": 49.15502,
-      "lon": -125.90843,
+      "lon": -125.90845,
       "sog": 0.0,
-      "cog": 269.6,
-      "heading": 68,
-      "nav_status": "Moored",
-      "timestamp_utc": "2026-12-21T06:48:36Z"
+      "cog": 0.0,
+      "heading": null,
+      "nav_status": "Transmitting Static AIS",
+      "timestamp_utc": "2026-12-22T18:44:00Z"
     },
     "316005337": {
       "mmsi": "316005337",
@@ -137,13 +137,13 @@
     "316017163": {
       "mmsi": "316017163",
       "vessel_id": "ccgs-cape-palmerston",
-      "lat": 50.02225,
+      "lat": 50.02224,
       "lon": -125.23831,
       "sog": 0.0,
-      "cog": 172.1,
-      "heading": 253,
+      "cog": 353.1,
+      "heading": 255,
       "nav_status": "Undefined",
-      "timestamp_utc": "2026-12-12T04:05:04Z"
+      "timestamp_utc": "2026-12-22T18:42:47Z"
     }
   }
 }
